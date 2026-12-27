@@ -1,0 +1,6 @@
+{
+  "name": "Bunny Jump",
+  "description": "An endless chunky pixel-art vertical platformer where a cute rabbit hops ledge to ledge, collects coins and carrots, and dodges or squashes flying birds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

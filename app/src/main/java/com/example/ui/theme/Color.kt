@@ -1,0 +1,65 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Backdrop & Phone Frame
+val BackdropNearBlack = Color(0xFF070B14)
+val BackdropGridLine = Color(0xFF141D33)
+val PhoneNavyBody = Color(0xFF121A2F)
+val PhoneNavyBezel = Color(0xFF213054)
+val PhoneNavyHighlight = Color(0xFF334978)
+val PhoneScreenBorder = Color(0xFF0B1020)
+val PhoneBottomBar = Color(0xFF0E1526)
+
+// Accent markers & badges
+val AccentYellow = Color(0xFFFFD93D)
+val AccentYellowShadow = Color(0xFFC99700)
+val AccentRed = Color(0xFFFF595E)
+val AccentGreen = Color(0xFF4CD964)
+val AccentBlue = Color(0xFF4EA8DE)
+val AccentMint = Color(0xFFB8F2E6)
+val AccentOrange = Color(0xFFFF8C42)
+val AccentPink = Color(0xFFFFA5B8)
+
+// Cards & Text
+val CardSurfaceDark = Color(0xFF11192E)
+val CardSurfaceBorder = Color(0xFF263559)
+val KeyBadgeBg = Color(0xFF1B2744)
+val KeyBadgeBorder = Color(0xFF3A4E7A)
+val TextPrimary = Color(0xFFF4F7FF)
+val TextSecondary = Color(0xFFA9B7D6)
+val TextDarkInk = Color(0xFF10172A)
+
+// Sky progression (Mint -> Sky Blue -> Cobalt -> Deep Night Blue)
+val SkyMintTop = Color(0xFF8BE8D6)
+val SkyMintBottom = Color(0xFFD9FFF5)
+val SkyDayTop = Color(0xFF56CCF2)
+val SkyDayBottom = Color(0xFFBAE8FF)
+val SkyDuskTop = Color(0xFF2B59C3)
+val SkyDuskBottom = Color(0xFF6BA6E8)
+val SkyDeepTop = Color(0xFF0D1B3E)
+val SkyDeepBottom = Color(0xFF203A70)
+
+// World & Sprites
+val GrassHighlight = Color(0xFF7AE582)
+val GrassMain = Color(0xFF43C45B)
+val GrassDark = Color(0xFF2A853E)
+val DirtMain = Color(0xFF9C6644)
+val DirtDark = Color(0xFF6F4529)
+val MovingLedgeTop = Color(0xFF64DFDF)
+val MovingLedgeBody = Color(0xFF2A6F97)
+val CrumbleLedgeTop = Color(0xFFE9C46A)
+val CrumbleLedgeBody = Color(0xFFA47148)
+val SpringMetal = Color(0xFFCBD5E1)
+val SpringCap = Color(0xFFFF4D6D)
+val BunnyWhite = Color(0xFFFFFFFF)
+val BunnyCream = Color(0xFFECF3FF)
+val BunnyOutline = Color(0xFF162038)
+val BunnyEarPink = Color(0xFFFF9BB3)
+val BirdRed = Color(0xFFE63946)
+val BirdWing = Color(0xFFFF758F)
+val BirdBeak = Color(0xFFFFD166)
+val BirdFastPurple = Color(0xFF9B5DE5)
+val BirdFastWing = Color(0xFFC77DFF)
+val SunCore = Color(0xFFFFF3B0)
+val SunGlow = Color(0xFFFFD93D)
